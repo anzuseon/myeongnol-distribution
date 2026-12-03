@@ -7,7 +7,7 @@
                         "name":  "명선놀이터 시즌3 · 26.3",
                         "description":  "Minecraft 26.3 · Fabric 0.19.5",
                         "icon":  "https://raw.githubusercontent.com/anzuseon/myeongnol-distribution/main/servers/Myeongnol-Test-26.3/server-icon-c54d762b7541aa51.png",
-                        "version":  "1.0.108",
+                        "version":  "1.0.109",
                         "address":  "zzibalworld.kro.kr:25565",
                         "minecraftVersion":  "26.3",
                         "mainServer":  true,
@@ -201,13 +201,13 @@
                                                          }
                                         },
                                         {
-                                            "id":  "generated.fabricmod:myeongnol_client:0.90.497-SNAPSHOT@jar",
+                                            "id":  "generated.fabricmod:myeongnol_client:0.90.500-SNAPSHOT@jar",
                                             "name":  "Myeongnol Client",
                                             "type":  "FabricMod",
                                             "artifact":  {
-                                                             "size":  436218176,
-                                                             "MD5":  "db74cf5f3f26be6ccebd3578ae3baa6e",
-                                                             "url":  "https://github.com/anzuseon/myeongnol-distribution/releases/download/artifact-f7fca49a1cf471f9e2d5fb5f8c03582ceddd3403530ebc698f95b900a67dbc2c/myeongnol-client-0.90.497-SNAPSHOT-mc26.3.jar"
+                                                             "size":  447232881,
+                                                             "MD5":  "c57e00000f22c3145d0ecf1a05f265d4",
+                                                             "url":  "https://github.com/anzuseon/myeongnol-distribution/releases/download/artifact-19fa73fc9cb697f31809df8b08e63a0e3d2004194aac07c421124e7cf24121c5/myeongnol-client-0.90.500-SNAPSHOT-mc26.3.jar"
                                                          }
                                         },
                                         {
